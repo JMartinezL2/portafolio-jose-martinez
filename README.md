@@ -2,7 +2,7 @@
 
 ## Descripción
 
-Portafolio personal desarrollado como actividad académica utilizando HTML5 y CSS3. El sitio presenta información profesional, habilidades en redes informáticas, experiencia relacionada con ciberseguridad, proyectos y un formulario visual de contacto.
+Portafolio personal desarrollado para la Actividad Integradora 2. Mantiene la estructura de la Actividad 1 y agrega interactividad con JavaScript, validación del formulario y persistencia de datos con `localStorage`.
 
 ## Información del estudiante
 
@@ -14,67 +14,64 @@ Portafolio personal desarrollado como actividad académica utilizando HTML5 y CS
 
 - HTML5
 - CSS3
+- JavaScript
 - Git
 - GitHub
 - SVG
 - Diseño responsive
 
+## Funcionalidades de la Actividad Integradora 2
+
+- Archivo externo `script.js` enlazado desde `index.html`.
+- Eventos `click`, `mouseover`, `mouseout`, `input` y `submit` mediante `addEventListener()`.
+- Manipulación del DOM para mostrar mensajes, contar visitas y cambiar clases CSS.
+- Funciones JavaScript y estructura condicional `if`.
+- Validación básica del formulario de contacto antes de mostrar la confirmación.
+- Modo oscuro con botón interactivo.
+- Uso de `localStorage` para conservar el modo elegido y el contador de visitas.
+- Uso de `localStorage` para recuperar el borrador del formulario después de recargar la página.
+
 ## Estructura del proyecto
 
-
+```text
 portafolio-jose-martinez/
 ├── index.html
 ├── styles.css
+├── script.js
 ├── README.md
 └── img/
     ├── avatar.svg
     ├── proyecto-1.svg
     └── proyecto-2.svg
-
-
-## Requisitos técnicos aplicados
-
-- Etiquetas semánticas: `header`, `nav`, `main`, `section`, `article` y `footer`.
-- Archivo principal `index.html`.
-- Hoja de estilos externa `styles.css`.
-- Carpeta `img` para las imágenes.
-- Clases CSS para organizar los estilos.
-- Variables CSS mediante `:root`.
-- Uso de `display: flex`.
-- Uso de `:hover`.
-- Diseño responsive para dispositivos móviles.
-- Formulario visual de contacto.
+```
 
 ## Cómo visualizar el proyecto
 
 1. Descarga o clona el repositorio.
-2. Abre la carpeta del proyecto.
-3. Ejecuta `index.html` en un navegador.
-4. También puedes utilizar la extensión **Live Server** de Visual Studio Code.
+2. Abre la carpeta del proyecto en Visual Studio Code.
+3. Ejecuta `index.html` en un navegador o utiliza la extensión **Live Server**.
+4. Para comprobar `localStorage`, cambia el modo oscuro, escribe datos en el formulario y recarga la página.
 
 ## Git y GitHub
 
-Se recomienda realizar commits que representen avances reales del proyecto. Ejemplo:
+La Actividad Integradora 2 se desarrolló mediante commits separados para evidenciar el progreso:
 
-
-1. Estructura inicial del proyecto
-2. Agregada navegación y sección principal
-3. Agregadas secciones sobre mí y habilidades
-4. Agregada sección de proyectos y contacto
-5. Aplicados estilos finales al portafolio
-
+1. `Integracion del archivo JavaScript`
+2. `Implementacion de eventos interactivos`
+3. `Manipulacion dinamica del DOM`
+4. `Validacion del formulario de contacto`
+5. `Persistencia con LocalStorage y actualizacion del README`
 
 ## GitHub Pages
 
-Para publicar el sitio:
+Para publicar el sitio desde GitHub:
 
-1. Abre **Settings** en el repositorio de GitHub.
+1. Abre **Settings** en el repositorio.
 2. Entra a **Pages**.
 3. Selecciona **Deploy from a branch**.
-4. Selecciona la rama `main`.
-5. Selecciona la carpeta `/ (root)`.
-6. Guarda los cambios.
+4. Selecciona la rama `master` y la carpeta `/ (root)`.
+5. Guarda los cambios y espera a que GitHub genere el enlace.
 
 ## Nota
 
-El formulario de contacto es visual y no envía información a un servidor.
+El formulario realiza una validación en el navegador. No envía información a un servidor.

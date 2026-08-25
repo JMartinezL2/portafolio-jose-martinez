@@ -64,6 +64,32 @@ document.addEventListener("DOMContentLoaded", function () {
 
     contactForm.addEventListener("input", guardarBorrador);
 
+    function actualizarTema() {
+        const modoOscuro = localStorage.getItem("modoOscuro") === "true";
+        document.body.classList.toggle("dark-mode", modoOscuro);
+        themeToggle.textContent = modoOscuro ? "Modo claro" : "Modo oscuro";
+    }
+
+    function cargarBorrador() {
+        nombreInput.value = localStorage.getItem("borradorNombre") || "";
+        correoInput.value = localStorage.getItem("borradorCorreo") || "";
+        mensajeInput.value = localStorage.getItem("borradorMensaje") || "";
+    }
+
+    function guardarBorrador() {
+        localStorage.setItem("borradorNombre", nombreInput.value);
+        localStorage.setItem("borradorCorreo", correoInput.value);
+        localStorage.setItem("borradorMensaje", mensajeInput.value);
+    }
+
+    themeToggle.addEventListener("click", function () {
+        const activarModoOscuro = !document.body.classList.contains("dark-mode");
+        localStorage.setItem("modoOscuro", activarModoOscuro);
+        actualizarTema();
+    });
+
+    contactForm.addEventListener("input", guardarBorrador);
+
     contactForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
