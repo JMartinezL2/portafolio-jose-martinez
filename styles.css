@@ -665,3 +665,6 @@ body.dark-mode .projects { background-color: #151d2b; }
 body.dark-mode .btn-secondary { border-color: #dbe4ef; color: #dbe4ef; }
 body.dark-mode .btn-secondary:hover { background-color: #dbe4ef; color: #172033; }
 body.dark-mode .form-group input, body.dark-mode .form-group textarea { background-color: #111827; color: #f3f4f6; border-color: #475569; }
+
+.welcome-message, .visit-count { color: #3478d4; font-weight: bold; margin-top: 8px; }
+body.dark-mode .welcome-message, body.dark-mode .visit-count { color: #72a9ef; }

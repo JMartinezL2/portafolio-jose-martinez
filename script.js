@@ -8,6 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const correoInput = document.getElementById("correo");
     const mensajeInput = document.getElementById("mensaje");
     const skillCards = document.querySelectorAll(".skill-card");
+    const visitCount = document.getElementById("visitCount");
 
     function actualizarTema() {
         const modoOscuro = localStorage.getItem("modoOscuro") === "true";
