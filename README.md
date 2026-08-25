@@ -54,14 +54,13 @@ portafolio-jose-martinez/
 
 ## Git y GitHub
 
-La Actividad Integradora 2 se desarrolló mediante commits separados para evidenciar el progreso:
+La Actividad Integradora 2 se desarrolló mediante cinco commits nuevos para evidenciar el progreso:
 
 1. `Integracion del archivo JavaScript`
 2. `Implementacion de eventos interactivos`
 3. `Manipulacion dinamica del DOM`
 4. `Validacion del formulario de contacto`
-5. `Persistencia con LocalStorage y actualizacion del README`
-6. `Ajustes finales de JavaScript y validacion de correo`
+5. `Persistencia con LocalStorage y ajustes finales`
 
 ## GitHub Pages
 
