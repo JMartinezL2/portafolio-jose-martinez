@@ -7,8 +7,18 @@ document.addEventListener("DOMContentLoaded", function () {
     const nombreInput = document.getElementById("nombre");
     const correoInput = document.getElementById("correo");
     const mensajeInput = document.getElementById("mensaje");
+    const contactForm = document.getElementById("contactForm");
+    const formStatus = document.getElementById("formStatus");
+    const nombreInput = document.getElementById("nombre");
+    const correoInput = document.getElementById("correo");
+    const mensajeInput = document.getElementById("mensaje");
     const skillCards = document.querySelectorAll(".skill-card");
     const visitCount = document.getElementById("visitCount");
+    const contactForm = document.getElementById("contactForm");
+    const formStatus = document.getElementById("formStatus");
+    const nombreInput = document.getElementById("nombre");
+    const correoInput = document.getElementById("correo");
+    const mensajeInput = document.getElementById("mensaje");
 
     function actualizarTema() {
         const modoOscuro = localStorage.getItem("modoOscuro") === "true";

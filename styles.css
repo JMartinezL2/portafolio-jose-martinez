@@ -668,3 +668,7 @@ body.dark-mode .form-group input, body.dark-mode .form-group textarea { backgrou
 
 .welcome-message, .visit-count { color: #3478d4; font-weight: bold; margin-top: 8px; }
 body.dark-mode .welcome-message, body.dark-mode .visit-count { color: #72a9ef; }
+
+.form-status { margin-top: 15px; font-weight: bold; }
+.form-status.error { color: #c0392b; }
+.form-status.success { color: #218c5a; }
