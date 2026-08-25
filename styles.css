@@ -551,3 +551,117 @@ img {
         padding: 70px 5%;
     }
 }
+/* ===============================
+   FUNCIONALIDADES JAVASCRIPT
+================================ */
+
+.theme-toggle {
+    border: 1px solid #7f8a9b;
+    border-radius: 6px;
+    padding: 7px 11px;
+    background: transparent;
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-toggle:hover {
+    background-color: #2c3a52;
+}
+
+.welcome-message,
+.visit-count {
+    color: #3478d4;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.skill-highlight {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(52, 120, 212, 0.16);
+}
+
+.form-status {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form-status.error {
+    color: #c0392b;
+}
+
+.form-status.success {
+    color: #218c5a;
+}
+
+body.dark-mode {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+body.dark-mode .hero h1,
+body.dark-mode .section-heading h2,
+body.dark-mode .skill-card h3,
+body.dark-mode .about-card h3 {
+    color: #f3f4f6;
+}
+
+body.dark-mode .hero-description,
+body.dark-mode .skill-card p,
+body.dark-mode .about-text,
+body.dark-mode .about-card ul,
+body.dark-mode .section-heading > p:not(.eyebrow) {
+    color: #c4ccd8;
+}
+
+body.dark-mode .section {
+    border-color: #263247;
+}
+
+body.dark-mode .skill-card,
+body.dark-mode .project-card,
+body.dark-mode .contact,
+body.dark-mode .contact-form {
+    background-color: #1b2433;
+    border-color: #334155;
+}
+
+body.dark-mode .projects {
+    background-color: #151d2b;
+}
+
+body.dark-mode .btn-secondary {
+    border-color: #dbe4ef;
+    color: #dbe4ef;
+}
+
+body.dark-mode .btn-secondary:hover {
+    background-color: #dbe4ef;
+    color: #172033;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+    background-color: #111827;
+    color: #f3f4f6;
+    border-color: #475569;
+}
+
+body.dark-mode .welcome-message,
+body.dark-mode .visit-count {
+    color: #72a9ef;
+}
+
+/* Interacciones de JavaScript */
+.theme-toggle { border: 1px solid #7f8a9b; border-radius: 6px; padding: 7px 11px; background: transparent; color: white; font-family: inherit; cursor: pointer; transition: 0.3s; }
+.theme-toggle:hover { background-color: #2c3a52; }
+.skill-highlight { transform: translateY(-7px); box-shadow: 0 8px 20px rgba(52, 120, 212, 0.16); }
+body.dark-mode { background-color: #111827; color: #e5e7eb; }
+body.dark-mode .hero h1, body.dark-mode .section-heading h2, body.dark-mode .skill-card h3, body.dark-mode .about-card h3 { color: #f3f4f6; }
+body.dark-mode .hero-description, body.dark-mode .skill-card p, body.dark-mode .about-text, body.dark-mode .about-card ul, body.dark-mode .section-heading > p:not(.eyebrow) { color: #c4ccd8; }
+body.dark-mode .skill-card, body.dark-mode .project-card, body.dark-mode .contact, body.dark-mode .contact-form { background-color: #1b2433; border-color: #334155; }
+body.dark-mode .projects { background-color: #151d2b; }
+body.dark-mode .btn-secondary { border-color: #dbe4ef; color: #dbe4ef; }
+body.dark-mode .btn-secondary:hover { background-color: #dbe4ef; color: #172033; }
+body.dark-mode .form-group input, body.dark-mode .form-group textarea { background-color: #111827; color: #f3f4f6; border-color: #475569; }
