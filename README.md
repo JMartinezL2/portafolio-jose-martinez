@@ -61,6 +61,7 @@ La Actividad Integradora 2 se desarrolló mediante commits separados para eviden
 3. `Manipulacion dinamica del DOM`
 4. `Validacion del formulario de contacto`
 5. `Persistencia con LocalStorage y actualizacion del README`
+6. `Ajustes finales de JavaScript y validacion de correo`
 
 ## GitHub Pages
 
